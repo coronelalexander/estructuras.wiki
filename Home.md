@@ -20,7 +20,7 @@ Las estructuras pueden ser naturales (creadas por la naturaleza como el esquelet
 cuevas, los barrancos, etc.) o artificiales (creadas por el hombre como las viviendas, los
 vehículos, las carreteras, los aviones, etc.)
 
-**tipos de estructura**s 
+**tipos de estructuraS** 
 
 naturales (creadas por la naturaleza como el esqueleto, las
 cuevas, los barrancos, etc.) o artificiales (creadas por el hombre como las viviendas, los
@@ -36,9 +36,13 @@ vehículos, las carreteras, los aviones, etc.)
 4. Una célula.
 5. Una telaraña
 
-**artificiales **
+**artificiales**
 1. Un edificio de apartamentos.
 2. Una tienda de campaña.
 3. Una turbina eólica.
 4. Una represa hidráulica.
 5. Un tinglado.
+
+*ANALISIS, DILIMITACION DE LA SITUACION DE PROBLEMAS DEL PROYECTO** 
+
+
